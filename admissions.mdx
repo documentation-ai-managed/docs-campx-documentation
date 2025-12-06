@@ -1,0 +1,99 @@
+---
+title: Admissions
+description: Streamlined admission processes with digital applications and automation
+---
+
+## Digital Application System
+
+CampX transforms the admissions process with fully digital application forms, automated document verification, and intelligent applicant tracking that reduces processing time and improves conversion rates.
+
+<Columns cols={2}>
+  <Card title="Online Applications" icon="file-plus" href="#">
+    Students can apply online from anywhere with real-time form validation.
+  </Card>
+  <Card title="Document Management" icon="folder" href="#">
+    Secure upload and verification of academic documents and certificates.
+  </Card>
+</Columns>
+
+## Application Workflow
+
+Configure customizable admission workflows that match your institution's requirements, from initial inquiry to final enrollment.
+
+<Tabs>
+  <Tab title="Undergraduate" icon="graduation-cap">
+    Streamlined process for bachelor's degree programs.
+  </Tab>
+  <Tab title="Postgraduate" icon="book-open">
+    Advanced requirements for master's and doctoral programs.
+  </Tab>
+  <Tab title="Professional" icon="briefcase">
+    Specialized admissions for vocational and professional courses.
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">Set up automated email notifications to keep applicants informed throughout the process.</Callout>
+
+<Steps>
+  <Step title="Configure Programs" icon="settings">
+    Set up admission requirements for each program and course.
+  </Step>
+  <Step title="Publish Forms" icon="share">
+    Make application forms available on your institutional website.
+  </Step>
+  <Step title="Review Applications" icon="eye">
+    Use dashboards to review and evaluate incoming applications.
+  </Step>
+</Steps>
+
+<Expandable title="Advanced Admission Features" default-open="false">
+  Advanced features include AI-powered applicant scoring, automated interview scheduling, and integration with entrance exam results.
+</Expandable>
+
+## Merit-Based Selection
+
+Implement fair and transparent selection processes with configurable scoring systems and automated ranking algorithms.
+
+<CodeGroup tabs="Node.js,Java">
+  ````javascript
+  // Submit application
+const application = await api.submitApplication({
+  applicant: {
+    name: 'Rahul Sharma',
+    email: 'rahul@example.com',
+    phone: '+91-9876543210'
+  },
+  program: 'B.Tech Computer Science',
+  documents: [
+    { type: 'marksheet', file: '10th_marks.pdf' },
+    { type: 'certificate', file: 'entrance_cert.pdf' }
+  ],
+  preferences: ['Day Scholar', 'Hostel']
+});
+  ````
+  ````java
+// Process admission application
+AdmissionApplication app = new AdmissionApplication();
+app.setApplicantName("Rahul Sharma");
+app.setProgram("B.Tech Computer Science");
+app.addDocument("10th_marks.pdf", DocumentType.MARKSHEET);
+app.addDocument("entrance_cert.pdf", DocumentType.CERTIFICATE);
+
+api.submitApplication(app);
+  ````
+</CodeGroup>
+
+<ExpandableGroup>
+  <Expandable title="Payment Integration" default-open="true">
+    Secure payment processing for application fees and deposits with support for multiple payment methods.
+  </Expandable>
+  <Expandable title="Waitlist Management" default-open="false">
+    Automated waitlist management with notifications and seat allocation based on cancellation policies.
+  </Expandable>
+</ExpandableGroup>
+
+## Reporting and Analytics
+
+Track admission trends, conversion rates, and demographic data to optimize your recruitment strategies.
+
+<Callout kind="success">Digital admissions have reduced processing time by 60% and improved applicant satisfaction scores.</Callout>

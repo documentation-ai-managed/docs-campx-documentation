@@ -1,0 +1,101 @@
+---
+title: Curriculum Planning
+description: Design and manage dynamic curricula with modern educational tools
+---
+
+## Curriculum Design Framework
+
+CampX offers a flexible curriculum planning system that supports both traditional and modern educational approaches, allowing institutions to create comprehensive learning pathways that align with national standards and institutional goals.
+
+<Columns cols={3}>
+  <Card title="Course Builder" icon="book" href="#">
+    Create structured courses with modules, assessments, and learning objectives.
+  </Card>
+  <Card title="Syllabus Generator" icon="file-text" href="#">
+    Automatically generate detailed syllabi from course structures.
+  </Card>
+  <Card title="Assessment Tools" icon="check-circle" href="#">
+    Design quizzes, assignments, and examinations with automated grading.
+  </Card>
+</Columns>
+
+## Learning Objectives Mapping
+
+Map curriculum components to specific learning outcomes and track student progress against established educational standards.
+
+<Tabs>
+  <Tab title="National Standards" icon="award">
+    Align with CBSE, ICSE, or state board requirements.
+  </Tab>
+  <Tab title="Custom Frameworks" icon="target">
+    Define institution-specific learning objectives.
+  </Tab>
+  <Tab title="Competency Based" icon="star">
+    Focus on skill development and practical knowledge.
+  </Tab>
+</Tabs>
+
+<Callout kind="info">Curriculum planning integrates seamlessly with student performance tracking for continuous improvement.</Callout>
+
+<Steps>
+  <Step title="Define Objectives" icon="target">
+    Establish clear learning outcomes for each course and program.
+  </Step>
+  <Step title="Build Modules" icon="layers">
+    Create modular content that can be reused across programs.
+  </Step>
+  <Step title="Set Assessments" icon="clipboard-check">
+    Design evaluation methods that measure student achievement.
+  </Step>
+</Steps>
+
+<Expandable title="Advanced Curriculum Features" default-open="false">
+  Advanced features include competency mapping, credit system integration, and automated syllabus updates.
+</Expandable>
+
+## Content Management
+
+Organize educational content with tagging, categorization, and version control to ensure curriculum materials remain current and accessible.
+
+<CodeGroup tabs="REST API,GraphQL">
+  ````javascript
+  // Create new course
+const course = await api.createCourse({
+  title: 'Advanced Mathematics',
+  code: 'MATH-301',
+  credits: 3,
+  objectives: ['Algebra proficiency', 'Calculus fundamentals'],
+  syllabus: {
+    modules: [
+      { title: 'Linear Algebra', duration: '2 weeks' },
+      { title: 'Differential Equations', duration: '3 weeks' }
+    ]
+  }
+});
+  ````
+  ````graphql
+mutation CreateCourse($input: CourseInput!) {
+  createCourse(input: $input) {
+    id
+    title
+    code
+    status
+  }
+}
+  ````
+</CodeGroup>
+
+<ExpandableGroup>
+  <Expandable title="Multi-language Support" default-open="true">
+    Curriculum content can be created in multiple languages to support diverse student populations across India.
+  </Expandable>
+  <Expandable title="Integration with LMS" default-open="false">
+    Seamless integration with learning management systems for automated content delivery and assessment.
+  </Expandable>
+</ExpandableGroup>
+
+## Curriculum Analytics
+
+Track curriculum effectiveness with detailed analytics on student engagement, completion rates, and learning outcomes.
+
+<Callout kind="success">Institutions using CampX curriculum tools have seen 25% improvement in student learning outcomes.</Callout>

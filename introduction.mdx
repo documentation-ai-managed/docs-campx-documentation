@@ -1,0 +1,91 @@
+---
+title: Introduction
+description: Overview of CampX and its role in modernizing Indian education
+---
+
+## Welcome to CampX
+
+CampX empowers educational institutions across India with innovative technology that bridges traditional teaching methods with modern digital solutions. Our comprehensive platform streamlines campus operations, enhances student learning experiences, and drives institutional growth in the rapidly evolving education landscape.
+
+<Columns cols={3}>
+  <Card title="Student Management" icon="users" href="student-management">
+    Efficiently manage student data, attendance, and performance tracking across your institution.
+  </Card>
+  <Card title="Curriculum Planning" icon="book" href="curriculum-planning">
+    Design and implement dynamic curricula that adapt to modern educational needs.
+  </Card>
+  <Card title="Admissions" icon="user-plus" href="admissions">
+    Streamline the admissions process with automated workflows and digital applications.
+  </Card>
+</Columns>
+
+## Key Features
+
+CampX provides a complete digital ecosystem tailored for Indian educational institutions, combining traditional values with cutting-edge technology.
+
+<Tabs>
+  <Tab title="Operations" icon="settings">
+    Streamline administrative tasks with automated workflows for fee collection, exam scheduling, and resource allocation.
+  </Tab>
+  <Tab title="Learning" icon="graduation-cap" href="#">
+    Enhance student engagement through interactive digital content and personalized learning paths.
+  </Tab>
+  <Tab title="Analytics" icon="bar-chart" href="#">
+    Gain insights into institutional performance with comprehensive reporting and data analytics.
+  </Tab>
+</Tabs>
+
+<Callout kind="info">Get started by exploring our core features and see how CampX can transform your institution's digital capabilities.</Callout>
+
+<Expandable title="System Requirements" default-open="false">
+  CampX requires modern web browsers and supports both desktop and mobile access for administrators and students alike.
+</Expandable>
+
+<Steps>
+  <Step title="Sign Up" icon="user-plus">
+    Create your institutional account and set up your basic profile.
+  </Step>
+  <Step title="Configure" icon="settings">
+    Customize settings for your specific educational model and requirements.
+  </Step>
+  <Step title="Integrate" icon="plug">
+    Connect with existing systems and import student data seamlessly.
+  </Step>
+</Steps>
+
+<ExpandableGroup>
+  <Expandable title="What makes CampX unique?" default-open="true">
+    CampX is designed specifically for the Indian education sector, understanding the unique challenges and opportunities in our diverse educational landscape.
+  </Expandable>
+  <Expandable title="Data security and compliance" default-open="false">
+    We prioritize data protection and comply with Indian data protection regulations to ensure your institutional data remains secure.
+  </Expandable>
+</ExpandableGroup>
+
+## Getting Started
+
+Begin your transformation journey with CampX by following these simple steps to set up your digital ecosystem.
+
+<CodeGroup tabs="Web Dashboard,API Setup">
+  ````javascript
+  // Initialize CampX client
+const client = new CampXClient({
+  apiKey: 'your-api-key',
+  institutionId: 'inst-12345'
+});
+
+// Connect to your institution
+await client.connect();
+  ````
+  ````python
+import campX
+
+# Setup API client
+client = campX.Client(
+    api_key='your-api-key',
+    institution_id='inst-12345'
+)
+  ````
+</CodeGroup>
+
+Ready to modernize your institution? Contact our team to schedule a personalized demo and see CampX in action.
